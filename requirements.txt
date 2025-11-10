@@ -1,0 +1,13 @@
+streamlit
+python-dotenv
+langchain
+openai
+pinecone-client
+pypdf
+python-docx
+beautifulsoup4
+requests
+apscheduler
+tiktoken
+sentence-transformers
+sentence-transformers
